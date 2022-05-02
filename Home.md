@@ -10,3 +10,4 @@ Other Pages:
 
 https://github.com/alekdemaio/osProjectTwo/wiki/Memory-Management-Strategies
 https://github.com/alekdemaio/osProjectTwo/wiki/Simulator-Explanation
+https://github.com/alekdemaio/osProjectTwo/wiki/Results-Breakdown
