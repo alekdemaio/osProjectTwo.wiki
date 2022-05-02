@@ -1,1 +1,1 @@
-empty
+First Fit Scheduling- First Fit or FF starts from the lowest value in memory when looking for available space. From here FF slowly moves up through memory until a free space in memory, that is large enough, is found. When space is found that can be fit into by the specified process, it goes into that space. The next process that starts searching for memory space, does so in slot zero. This is a repetition of what was just done by the first process.
