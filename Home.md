@@ -7,3 +7,4 @@ Using simulation, this project seeks to create 50 processes with parameters rand
 4. Repeat Scenario 3, with only 1MB of memory.
 
 Other Pages:
+https://github.com/alekdemaio/osProjectTwo/wiki/Memory-Management-Strategies
