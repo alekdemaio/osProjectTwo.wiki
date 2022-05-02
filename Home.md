@@ -8,3 +8,4 @@ Using simulation, this project seeks to create 50 processes with parameters rand
 
 Other Pages:
 https://github.com/alekdemaio/osProjectTwo/wiki/Memory-Management-Strategies
+https://github.com/alekdemaio/osProjectTwo/wiki/Simulator-Explanation
