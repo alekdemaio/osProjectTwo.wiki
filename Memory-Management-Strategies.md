@@ -1,2 +1,4 @@
 ### First Fit Scheduling
 First Fit or FF starts from the lowest value in memory when looking for available space. From here FF slowly moves up through memory until a free space in memory, that is large enough, is found. When space is found that can be fit into by the specified process, it goes into that space. The next process that starts searching for memory space, does so in slot zero. This is a repetition of what was just done by the first process.
+### Worst Fit Scheduling
+Worst Fit of WF starts from the lowest value in memory when looking for available space. From here WF moves through memory until it finds a hole. WF then gets the size of the hole, saves its location and size, and moves on. WF moves on, looking for more holes. The remainder of the holes in memory are compared to the saved hole in such a way that after the entirety of memory is iterated through, the largest hole is saved. The process is then put into this largest hole.
